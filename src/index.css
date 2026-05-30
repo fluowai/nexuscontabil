@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+/* 🚀 ELITE LIGHT THEME OVERRIDES 🚀 */
+html, body {
+  background-color: #f8fafc !important; /* slate-50 */
+  color: #1e293b !important; /* slate-800 */
+}
+
+/* Page, cards & layout backgrounds */
+.bg-slate-900 {
+  background-color: #f8fafc !important; /* slate-50 */
+}
+.bg-slate-950 {
+  background-color: #ffffff !important; /* white cards */
+}
+.bg-slate-950\/40, .bg-slate-950\/60, .bg-slate-950\/80, .bg-slate-900\/10, .bg-slate-900\/30, .bg-slate-900\/50, .bg-slate-900\/60, .bg-slate-950\/50 {
+  background-color: #f1f5f9 !important; /* slate-100 */
+}
+
+/* Borders */
+.border-slate-950, .border-slate-900, .border-slate-900\/40, .border-slate-900\/30, .border-slate-900\/50, .border-slate-800, .border-slate-800\/40, .border-slate-800\/20, .border-slate-800\/80 {
+  border-color: #e2e8f0 !important; /* slate-200 */
+}
+
+/* Form inputs & interactive components */
+input[type="text"], input[type="email"], input[type="tel"], input[type="number"], select, textarea {
+  background-color: #ffffff !important;
+  color: #0f172a !important; /* slate-900 */
+  border: 1px solid #cbd5e1 !important; /* slate-300 */
+}
+input[type="text"]:focus, input[type="email"]:focus, input[type="tel"]:focus, input[type="number"]:focus, select:focus, textarea:focus {
+  border-color: #10b981 !important; /* emerald-500 */
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.1) !important;
+  outline: none !important;
+}
+input::placeholder, textarea::placeholder {
+  color: #94a3b8 !important; /* slate-400 */
+}
+
+/* Text color elements */
+.text-slate-100, .text-slate-200, .text-white, h2, h3, h4, h5 {
+  color: #0f172a !important; /* slate-900 */
+}
+.text-slate-300, .text-slate-400 {
+  color: #475569 !important; /* slate-600 */
+}
+.text-slate-500 {
+  color: #64748b !important; /* slate-500 */
+}
+
+/* Custom shadow configurations for light cards */
+.shadow-xl {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.04), 0 4px 6px -4px rgba(0, 0, 0, 0.04) !important;
+}
+
+/* Highlight badge updates */
+.bg-emerald-500\/10 {
+  background-color: #ecfdf5 !important;
+  color: #047857 !important;
+}
+.text-emerald-400 {
+  color: #059669 !important; /* emerald-600 */
+}
+.text-indigo-400 {
+  color: #4f46e5 !important; /* indigo-600 */
+}
+.bg-indigo-500\/10, .bg-indigo-500\/15 {
+  background-color: #e0e7ff !important;
+  color: #4338ca !important;
+}
+.text-rose-400 {
+  color: #dc2626 !important; /* red-600 */
+}
+.bg-rose-500\/10, .bg-rose-500\/15 {
+  background-color: #fee2e2 !important;
+  color: #b91c1c !important;
+}
+.text-amber-400, .text-amber-500 {
+  color: #d97706 !important; /* amber-600 */
+}
+.bg-amber-500\/10, .bg-amber-500\/15, .bg-amber-500\/20 {
+  background-color: #fef3c7 !important;
+  color: #b45309 !important;
+}
+.text-blue-400 {
+  color: #2563eb !important; /* blue-600 */
+}
+.bg-blue-500\/10, .bg-blue-500\/15 {
+  background-color: #dbeafe !important;
+  color: #1d4ed8 !important;
+}
+.text-purple-400 {
+  color: #7c3aed !important; /* purple-600 */
+}
+.bg-purple-500\/10, .bg-purple-500\/15 {
+  background-color: #f3e8ff !important;
+  color: #6d28d9 !important;
+}
+
+/* Action button improvements */
+.bg-emerald-500, .hover\:bg-emerald-400:hover {
+  background-color: #059669 !important; /* deep emerald */
+  color: #ffffff !important;
+}
+.hover\:bg-emerald-400:hover {
+  background-color: #047857 !important;
+}
+
+/* Custom scrollbars for professional dashboard feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}

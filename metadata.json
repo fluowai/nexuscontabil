@@ -1,0 +1,6 @@
+{
+  "name": "Nexus Contábil 360",
+  "description": "Plataforma inteligente ERP, CRM, Compliance e IA para escritórios contábeis brasileiros com motor tributário completo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
